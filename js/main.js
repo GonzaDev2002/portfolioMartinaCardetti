@@ -8,6 +8,9 @@ const paras = s => String(s ?? '').split(/\n\s*\n/).filter(p => p.trim())
 const link = u => !u ? '' : /^(https?:|mailto:|tel:)/i.test(u) ? u : 'https://' + u;
 const slug = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const BGS = ['light', 'alt', 'accent', 'dark'];
+const SHAPES = ['vertical', 'horizontal', 'square', 'original'];
+const SIZES = ['medium', 'small', 'large', 'full'];
+const POS = ['center', 'top', 'bottom'];
 const PREVIEW = new URLSearchParams(location.search).has('preview'); // vista previa dentro del panel
 
 // ---------- Plantillas de cada tipo de sección ----------
@@ -52,8 +55,11 @@ const T = {
     <div class="collections__grid">
       ${(s.items || []).map((c, i) => {
         const cover = c.cover || (c.images || [])[0];
+        const shape = SHAPES.includes(c.shape) ? c.shape : 'vertical';
+        const size = SIZES.includes(c.size) ? c.size : 'medium';
+        const pos = POS.includes(c.pos) ? c.pos : 'center';
         return `
-        <button class="card reveal" data-s="${si}" data-i="${i}">
+        <button class="card reveal shape-${shape} size-${size} pos-${pos}" data-s="${si}" data-i="${i}">
           <div class="card__img img-reveal">${cover ? `<img src="${esc(cover)}" alt="${esc(c.title)}" loading="lazy">` : `<span class="ph">${esc(c.title)}</span>`}</div>
           <div class="card__meta"><h3>${esc(c.title)}</h3><span class="label">${esc(c.year)}</span></div>
           ${c.description ? `<p>${esc(c.description)}</p>` : ''}

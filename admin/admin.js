@@ -18,6 +18,10 @@ const FONTS = {
   label: ['Jost', 'Montserrat', 'Inter', 'Raleway', 'Work Sans', 'Josefin Sans', 'Tenor Sans', 'Lato'],
 };
 const opts = list => list.map(f => [f, f]);
+// Portada de cada colección (el primer valor es el que se usa si no se eligió nada)
+const SHAPES = [['vertical', 'Vertical'], ['horizontal', 'Horizontal'], ['square', 'Cuadrada'], ['original', 'Original (sin recortar)']];
+const SIZES = [['medium', 'Mediano (2 por fila)'], ['small', 'Chico (3 por fila)'], ['large', 'Grande'], ['full', 'Ancho completo']];
+const POS = [['center', 'Centro'], ['top', 'Arriba'], ['bottom', 'Abajo']];
 const EM = 'Tip: *palabra* entre asteriscos = cursiva.';
 
 const SITE = [
@@ -58,7 +62,9 @@ const TYPES = {
   collections: { name: 'Colecciones', fields: [
     ['bigTitle', 'Título grande', 'text'],
     ['items', 'Colecciones', 'list', [['title', 'Nombre', 'text'], ['year', 'Año', 'text'],
-      ['description', 'Descripción', 'textarea'], ['images', 'Fotos (la marcada es la portada)', 'gallery']]]] },
+      ['description', 'Descripción', 'textarea'],
+      ['shape', 'Formato de la portada', 'select', SHAPES], ['size', 'Tamaño', 'select', SIZES], ['pos', 'Encuadre', 'select', POS],
+      ['images', 'Fotos (la marcada es la portada)', 'gallery']]]] },
   experience: { name: 'Experiencia', fields: [
     ['label', 'Etiqueta', 'text'], ['title', 'Título', 'text'],
     ['items', 'Trabajos', 'list', [['year', 'Fecha', 'text'], ['title', 'Lugar / puesto', 'text'], ['text', 'Descripción', 'textarea']]]] },
