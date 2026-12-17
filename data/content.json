@@ -123,7 +123,7 @@
     {
       "type": "collections",
       "visible": true,
-      "nav": "Colección - FM",
+      "nav": "Colecciones",
       "bg": "alt",
       "bigTitle": "fashion design ★ ★ ★ ",
       "items": [
@@ -139,6 +139,18 @@
           "shape": "horizontal",
           "size": "medium",
           "pos": "top"
+        },
+        {
+          "title": "Colección Querencia",
+          "year": "2025",
+          "description": "Querencia nace de una mirada sensible hacia la identidad argentina, sus paisajes, sus tradiciones y la riqueza de sus expresiones textiles. Inspirada en la libertad del movimiento ecuestre, la inmensidad de la pampa y el trabajo artesanal, la colección propone una reinterpretación contemporánea de nuestras raíces.\n\nLas siluetas orgánicas, los drapeados y las asimetrías evocan el movimiento de las crines y la acción del viento sobre el paisaje. Las guardas geométricas, los flecos, los cueros trenzados y las texturas inspiradas en el pelaje equino recuperan elementos característicos de la cultura criolla.\n\nUna paleta de tonos tierra, crudos, chocolates y terracotas acompaña una propuesta que explora el equilibrio entre fuerza y delicadeza, tradición y contemporaneidad.",
+          "shape": "original",
+          "size": "medium",
+          "pos": "center",
+          "images": [
+            "img/uploads/1797550465840-0-tr-ptico-argentino-de-siluetas-fluidas.jpg",
+            "img/uploads/1797550472414-0-tres-conjuntos-argentinos-de-espaldas.jpg"
+          ]
         }
       ]
     },
