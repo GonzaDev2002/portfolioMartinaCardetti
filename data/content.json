@@ -134,8 +134,11 @@
           "cover": "",
           "images": [
             "img/uploads/1797548453486-0-coleccion-flor-met-lica.jpg",
-            "img/uploads/1797548466362-0-cinco-siluetas-traseras-en-blanco-y-plat.jpg"
-          ]
+            "img/uploads/1797548788559-0-cinco-siluetas-traseras-en-blanco-y-plat.jpg"
+          ],
+          "shape": "horizontal",
+          "size": "medium",
+          "pos": "top"
         }
       ]
     },
