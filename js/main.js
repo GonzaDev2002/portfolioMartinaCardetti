@@ -83,6 +83,9 @@ $('.nav__toggle').onclick = e => {
 };
 $('.nav__links').addEventListener('click', () => document.body.classList.remove('menu-open'));
 
+// Acceso oculto al panel: Ctrl + Shift + E (además del © del pie)
+addEventListener('keydown', e => { if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === 'e') location.href = 'admin/'; });
+
 $('#year').textContent = new Date().getFullYear();
 const ready = () => document.body.classList.add('loaded');
 document.fonts.ready.then(() => setTimeout(ready, 400));

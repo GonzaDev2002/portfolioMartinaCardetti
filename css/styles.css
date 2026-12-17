@@ -166,6 +166,7 @@ body:not(.loaded) .hero .reveal { opacity: 0; transform: translateY(40px); }
 .contact__links a:hover { color: var(--seafoam); }
 
 .footer { background: var(--ink); color: var(--silence); display: flex; justify-content: space-between; align-items: center; padding: 2rem var(--pad); border-top: 1px solid rgba(236, 236, 231, .12); font-family: var(--sans); font-size: .75rem; letter-spacing: .15em; }
+.footer__admin { cursor: default; }
 .footer__script { font-family: var(--script); font-size: 1.8rem; letter-spacing: 0; }
 
 /* ---------- Lightbox ---------- */
