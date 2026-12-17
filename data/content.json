@@ -9,14 +9,14 @@
     "colors": {
       "bg": "#ecece7",
       "alt": "#e9e8e0",
-      "accent": "#c0cace",
+      "accent": "#ffffff",
       "soft": "#d1ccc4",
-      "dark": "#a2b3b1",
-      "text": "#1d1b19",
+      "dark": "#6a5648",
+      "text": "#45382b",
       "muted": "#6d6862"
     },
     "fonts": {
-      "display": "Italiana",
+      "display": "Josefin Sans",
       "script": "Monsieur La Doulaise",
       "body": "Cormorant Garamond",
       "label": "Jost"
@@ -36,7 +36,7 @@
     },
     {
       "type": "marquee",
-      "visible": true,
+      "visible": false,
       "nav": "",
       "bg": "alt",
       "items": [
@@ -62,10 +62,10 @@
       "visible": true,
       "nav": "Sobre mí",
       "bg": "light",
-      "quote": "“Hola, soy la persona detrás de *cada prenda*”",
+      "quote": "",
       "label": "Sobre mí",
       "title": "Diseñadora *&* estilista",
-      "text": "Diseñadora de indumentaria apasionada y comprometida con la moda, con una mirada creativa que combina técnica, estética y funcionalidad. Tengo experiencia en moldería tradicional y experimental, confección, análisis textil y desarrollo de producto, integrando procesos digitales.\n\nMe defino por mi creatividad y capacidad de adaptación, con una actitud proactiva y resolutiva frente a nuevos desafíos. Mi enfoque se sustenta en la responsabilidad, el liderazgo y el trabajo en equipo, buscando propuestas que equilibren innovación, identidad y coherencia visual.",
+      "text": "Diseñadora de indumentaria apasionada y comprometida con la moda, con una mirada creativa que combina técnica, estética y funcionalidad. Tengo experiencia en moldería tradicional y experimental, confección, análisis textil y desarrollo de producto, integrando procesos digitales.\n\nMe defino por mi creatividad y capacidad de adaptación, con una actitud proactiva y resolutiva frente a nuevos desafíos. Mi enfoque se sustenta en la responsabilidad, el liderazgo y el trabajo en equipo, buscando propuestas que equilibren innovación, identidad y coherencia visual.\nSoy diseñadora comprometida con la sociedad y el medioambiente, integrando la sustentabilidad, la inclusión y la responsabilidad social en cada uno de mis proyectos.\n\nMás allá de crear indumentaria, busco transmitir una visión: la moda no es solo lo que vestimos, sino una forma de expresión que refleja nuestra personalidad, nuestro estilo de vida y la esencia de quienes somos. Creo en una moda con propósito, capaz de generar impacto y conectar con las personas desde un lugar auténtico y profundo.",
       "image": "img/uploads/1797546033260-fashion-design.jpg"
     },
     {
@@ -173,8 +173,8 @@
       "nav": "Contacto",
       "bg": "dark",
       "label": "Contacto",
-      "title": "Hablemos",
-      "subtitle": "de tu próximo proyecto",
+      "title": "",
+      "subtitle": "Diseñar es mi manera de ver el mundo",
       "items": [
         {
           "label": "Email",
