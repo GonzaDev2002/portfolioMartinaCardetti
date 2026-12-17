@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Panel · Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header>
+    <h1>Panel del portfolio</h1>
+    <div class="actions">
+      <a href="../" target="_blank">Ver sitio ↗</a>
+      <button id="logout" hidden>Salir</button>
+    </div>
+  </header>
+
+  <!-- Acceso -->
+  <section id="login" class="box">
+    <h2>Ingresar</h2>
+    <p>Pegá un <b>token de GitHub</b> con permiso de escritura sobre el repositorio del sitio. Se guarda sólo en este navegador.</p>
+    <label>Repositorio (usuario/repo)<input id="repo" placeholder="usuario/portfolioMartinaCardetti"></label>
+    <label>Token<input id="token" type="password" placeholder="github_pat_..."></label>
+    <button id="enter" class="primary">Entrar</button>
+    <details>
+      <summary>¿Cómo creo el token?</summary>
+      <ol>
+        <li>GitHub → Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token.</li>
+        <li>Repository access: <b>Only select repositories</b> → este repositorio.</li>
+        <li>Permissions → Repository permissions → <b>Contents: Read and write</b>.</li>
+        <li>Generar, copiar y pegarlo acá.</li>
+      </ol>
+    </details>
+    <p id="login-msg" class="msg"></p>
+  </section>
+
+  <!-- Editor -->
+  <main id="editor" hidden>
+    <section class="box">
+      <h2>Fotos principales</h2>
+      <div id="main-images" class="slots"></div>
+    </section>
+
+    <section class="box">
+      <div class="row"><h2>Colecciones</h2><button id="add-col">+ Nueva colección</button></div>
+      <div id="cols"></div>
+    </section>
+
+    <div class="savebar">
+      <span id="status" class="msg">Sin cambios.</span>
+      <button id="save" class="primary">Guardar y publicar</button>
+    </div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

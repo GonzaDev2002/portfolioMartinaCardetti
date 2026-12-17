@@ -1,0 +1,29 @@
+{
+  "images": {
+    "hero": "img/martina.jpg",
+    "about": "img/martina.jpg"
+  },
+  "collections": [
+    {
+      "title": "Colección I",
+      "year": "2025",
+      "description": "Editá el nombre, la descripción y las fotos de esta colección desde el panel (/admin).",
+      "cover": "",
+      "images": []
+    },
+    {
+      "title": "Colección II",
+      "year": "2025",
+      "description": "Editá el nombre, la descripción y las fotos de esta colección desde el panel (/admin).",
+      "cover": "",
+      "images": []
+    },
+    {
+      "title": "Colección III",
+      "year": "2024",
+      "description": "Editá el nombre, la descripción y las fotos de esta colección desde el panel (/admin).",
+      "cover": "",
+      "images": []
+    }
+  ]
+}
