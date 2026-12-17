@@ -16,15 +16,18 @@ Settings → Pages → Deploy from a branch → `main` / root.
 El sitio queda en `https://<usuario>.github.io/portfolioMartinaCardetti/`.
 
 ## Panel de fotos
-Entrar a `https://<usuario>.github.io/portfolioMartinaCardetti/admin/`.
+Acceso oculto: tocar el **©** del pie de página, o **Ctrl + Shift + E**. (También `…/portfolioMartinaCardetti/admin/`.)
 
+**Configuración inicial (una vez, la hace el administrador):**
 1. Crear un token: GitHub → Settings → Developer settings → Personal access tokens → **Fine-grained** →
    sólo este repositorio → permiso **Contents: Read and write**.
-2. Pegar repositorio (`usuario/portfolioMartinaCardetti`) y token en el panel.
-3. Cambiar fotos, crear/editar/ordenar colecciones → **Guardar y publicar**.
-   Cada guardado es un commit; GitHub Pages actualiza en 1–2 minutos.
+2. En el panel, abrir *Configurar o cambiar la contraseña*: repositorio, token y una contraseña (12+ caracteres).
+3. El token se guarda **cifrado** (PBKDF2 + AES-GCM) en `admin/key.json`. Pasarle sólo la contraseña a la clienta.
 
-El token queda sólo en ese navegador. Botón **Salir** lo borra.
+**Uso diario:** contraseña → cambiar fotos, crear/editar/ordenar colecciones → **Guardar y publicar**.
+Cada guardado es un commit; GitHub Pages actualiza en 1–2 minutos.
+
+Cambiar contraseña o token vencido: repetir la configuración. Como `key.json` es público, usar una contraseña larga.
 
 ## Probar en local
 `content.json` se carga con `fetch`, así que hace falta un servidor (no abrir el archivo con doble clic):

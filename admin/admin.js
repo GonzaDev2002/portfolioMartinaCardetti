@@ -1,13 +1,16 @@
 // Panel simple: edita data/content.json y sube fotos al repo usando la API de GitHub.
-// No hay servidor: el token queda guardado sólo en el navegador (localStorage).
+// No hay servidor: el token de GitHub vive cifrado (AES-GCM) en admin/key.json y
+// sólo se descifra en el navegador con la contraseña. Dura lo que la pestaña (sessionStorage).
 const $ = s => document.querySelector(s);
 const API = 'https://api.github.com';
 const JSON_PATH = 'data/content.json';
+const KEY_PATH = 'admin/key.json';
 const LABELS = { hero: 'Portada', about: 'Sobre mí' };
 const MAX_SIDE = 2000; // px: las fotos se achican antes de subir para que el sitio cargue rápido
+const ITER = 600000;   // PBKDF2: hace lento probar contraseñas por fuerza bruta
 
-let repo = localStorage.getItem('pf_repo') || guessRepo();
-let token = localStorage.getItem('pf_token') || '';
+let repo = sessionStorage.getItem('pf_repo') || guessRepo();
+let token = sessionStorage.getItem('pf_token') || '';
 let data, sha;
 const pending = {}; // path -> base64 de fotos nuevas aún no subidas
 const preview = {}; // path -> dataURL para verlas antes de que GitHub Pages actualice
@@ -40,20 +43,64 @@ async function load() {
   render();
 }
 
+// ---------- Cifrado del token ----------
+const toB64 = buf => btoa(String.fromCharCode(...new Uint8Array(buf)));
+const fromB64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function deriveKey(pass, salt) {
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pass), 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: ITER, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+}
+async function encryptToken(tok, pass, repoName) {
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, await deriveKey(pass, salt), new TextEncoder().encode(tok));
+  return { repo: repoName, iter: ITER, salt: toB64(salt), iv: toB64(iv), data: toB64(ct) };
+}
+async function decryptToken(k, pass) {
+  const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64(k.iv) }, await deriveKey(pass, fromB64(k.salt)), fromB64(k.data));
+  return new TextDecoder().decode(pt);
+}
+
+function msg(el, t, cls = '') { $(el).textContent = t; $(el).className = 'msg ' + cls; }
+function remember() { sessionStorage.setItem('pf_repo', repo); sessionStorage.setItem('pf_token', token); }
+
 $('#repo').value = repo;
-$('#enter').onclick = async () => {
+
+$('#login-form').onsubmit = async e => {
+  e.preventDefault();
+  msg('#login-msg', 'Verificando…');
+  const k = await fetch(`key.json?t=${Date.now()}`).then(r => r.ok ? r.json() : null).catch(() => null);
+  if (!k) return msg('#login-msg', 'Todavía no hay contraseña configurada (o GitHub aún está publicándola: esperá 1–2 min).', 'err');
+  try {
+    token = await decryptToken(k, $('#pass').value);
+  } catch {
+    return msg('#login-msg', 'Contraseña incorrecta.', 'err');
+  }
+  repo = k.repo;
+  try { await load(); remember(); }
+  catch (err) { msg('#login-msg', 'La contraseña es correcta pero GitHub rechazó el token (' + err.message + '). ¿Venció? Configurá uno nuevo abajo.', 'err'); }
+};
+
+$('#setup-form').onsubmit = async e => {
+  e.preventDefault();
+  const pass = $('#newpass').value;
+  if (pass !== $('#newpass2').value) return msg('#setup-msg', 'Las contraseñas no coinciden.', 'err');
   repo = $('#repo').value.trim();
   token = $('#token').value.trim();
+  msg('#setup-msg', 'Guardando…');
   try {
-    await load();
-    localStorage.setItem('pf_repo', repo);
-    localStorage.setItem('pf_token', token);
-  } catch (e) {
-    $('#login-msg').className = 'msg err';
-    $('#login-msg').textContent = 'No se pudo entrar: ' + e.message + '. Revisá el repositorio y el token.';
+    await load(); // valida repo y token antes de guardar nada
+    const key = await encryptToken(token, pass, repo);
+    const old = await gh(`${KEY_PATH}?t=${Date.now()}`).catch(() => null);
+    await gh(KEY_PATH, { method: 'PUT', body: JSON.stringify({ message: 'Actualizar contraseña del panel', content: textToB64(JSON.stringify(key, null, 2) + '\n'), sha: old?.sha }) });
+    remember();
+  } catch (err) {
+    $('#login').hidden = false; $('#editor').hidden = true;
+    msg('#setup-msg', 'No se pudo: ' + err.message + '. Revisá el repositorio y el token.', 'err');
   }
 };
-$('#logout').onclick = () => { localStorage.removeItem('pf_token'); location.reload(); };
+
+$('#logout').onclick = () => { sessionStorage.clear(); location.reload(); };
 if (repo && token) load().catch(() => {});
 
 // ---------- Fotos ----------

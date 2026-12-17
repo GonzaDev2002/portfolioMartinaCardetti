@@ -20,20 +20,29 @@
   <!-- Acceso -->
   <section id="login" class="box">
     <h2>Ingresar</h2>
-    <p>Pegá un <b>token de GitHub</b> con permiso de escritura sobre el repositorio del sitio. Se guarda sólo en este navegador.</p>
-    <label>Repositorio (usuario/repo)<input id="repo" placeholder="usuario/portfolioMartinaCardetti"></label>
-    <label>Token<input id="token" type="password" placeholder="github_pat_..."></label>
-    <button id="enter" class="primary">Entrar</button>
-    <details>
-      <summary>¿Cómo creo el token?</summary>
+    <form id="login-form">
+      <label>Contraseña<input id="pass" type="password" autocomplete="current-password" required></label>
+      <button class="primary">Entrar</button>
+    </form>
+    <p id="login-msg" class="msg"></p>
+
+    <details id="setup">
+      <summary>Configurar o cambiar la contraseña (sólo administrador)</summary>
+      <p>El token de GitHub se guarda <b>cifrado</b> con la contraseña en <code>admin/key.json</code>. Sin la contraseña no sirve para nada.</p>
       <ol>
         <li>GitHub → Settings → Developer settings → Personal access tokens → <b>Fine-grained tokens</b> → Generate new token.</li>
         <li>Repository access: <b>Only select repositories</b> → este repositorio.</li>
         <li>Permissions → Repository permissions → <b>Contents: Read and write</b>.</li>
-        <li>Generar, copiar y pegarlo acá.</li>
       </ol>
+      <form id="setup-form">
+        <label>Repositorio (usuario/repo)<input id="repo" required placeholder="usuario/portfolioMartinaCardetti"></label>
+        <label>Token<input id="token" type="password" required placeholder="github_pat_..."></label>
+        <label>Nueva contraseña (mínimo 12 caracteres)<input id="newpass" type="password" minlength="12" autocomplete="new-password" required></label>
+        <label>Repetir contraseña<input id="newpass2" type="password" minlength="12" autocomplete="new-password" required></label>
+        <button class="primary">Guardar contraseña</button>
+      </form>
+      <p id="setup-msg" class="msg"></p>
     </details>
-    <p id="login-msg" class="msg"></p>
   </section>
 
   <!-- Editor -->
