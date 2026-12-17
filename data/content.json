@@ -1,29 +1,124 @@
 {
-  "images": {
-    "hero": "img/martina.jpg",
-    "about": "img/uploads/1797546033260-fashion-design.jpg"
+  "site": {
+    "name": "Martina Cardetti",
+    "title": "Martina Cardetti — Diseñadora de indumentaria & estilista",
+    "description": "Portfolio de Martina Cardetti, diseñadora de indumentaria y estilista en Córdoba, Argentina.",
+    "footerScript": "Diseñadora de indumentaria"
   },
-  "collections": [
+  "theme": {
+    "colors": {
+      "bg": "#ecece7",
+      "alt": "#e9e8e0",
+      "accent": "#c0cace",
+      "soft": "#d1ccc4",
+      "dark": "#1d1b19",
+      "text": "#1d1b19",
+      "muted": "#6d6862"
+    },
+    "fonts": {
+      "display": "Italiana",
+      "script": "Allura",
+      "body": "Cormorant Garamond",
+      "label": "Jost"
+    }
+  },
+  "sections": [
     {
-      "title": "Colección I",
-      "year": "2025",
-      "description": "Editá el nombre, la descripción y las fotos de esta colección desde el panel (/admin).",
-      "cover": "",
-      "images": []
+      "type": "hero",
+      "visible": true,
+      "nav": "",
+      "bg": "light",
+      "first": "Martina",
+      "last": "Cardetti",
+      "script": "Diseñadora de indumentaria",
+      "subtitle": "Diseño · Estilismo · Asesoría de imagen",
+      "image": "img/martina.jpg"
     },
     {
-      "title": "Colección II",
-      "year": "2025",
-      "description": "Editá el nombre, la descripción y las fotos de esta colección desde el panel (/admin).",
-      "cover": "",
-      "images": []
+      "type": "marquee",
+      "visible": true,
+      "nav": "",
+      "bg": "alt",
+      "items": [
+        { "text": "Moldería" },
+        { "text": "Estilismo" },
+        { "text": "Confección" },
+        { "text": "Desarrollo de producto" },
+        { "text": "Análisis textil" }
+      ]
     },
     {
-      "title": "Colección III",
-      "year": "2024",
-      "description": "Editá el nombre, la descripción y las fotos de esta colección desde el panel (/admin).",
-      "cover": "",
-      "images": []
+      "type": "about",
+      "visible": true,
+      "nav": "Sobre mí",
+      "bg": "light",
+      "quote": "“Hola, soy la persona detrás de *cada prenda*”",
+      "label": "Sobre mí",
+      "title": "Diseñadora *&* estilista",
+      "text": "Diseñadora de indumentaria apasionada y comprometida con la moda, con una mirada creativa que combina técnica, estética y funcionalidad. Tengo experiencia en moldería tradicional y experimental, confección, análisis textil y desarrollo de producto, integrando procesos digitales.\n\nMe defino por mi creatividad y capacidad de adaptación, con una actitud proactiva y resolutiva frente a nuevos desafíos. Mi enfoque se sustenta en la responsabilidad, el liderazgo y el trabajo en equipo, buscando propuestas que equilibren innovación, identidad y coherencia visual.",
+      "image": "img/uploads/1797546033260-fashion-design.jpg"
+    },
+    {
+      "type": "skills",
+      "visible": true,
+      "nav": "",
+      "bg": "light",
+      "leftLabel": "Formación",
+      "left": [
+        { "title": "Tecnicatura en Diseño de Indumentaria", "detail": "Universidad de Morón · ISDA · 2023 — 2025" },
+        { "title": "Workshop intensivo de Estilismo de Moda", "detail": "Nataliee Schiaverano · 2024" },
+        { "title": "Seminario en Asesoría de Imagen", "detail": "Instituto Superior de Diseño y Arte · 2023" },
+        { "title": "Bachiller en Ciencias Sociales y Humanidades", "detail": "Colegio Fasta Santo Domingo de Guzmán · 2017 — 2022" }
+      ],
+      "rightLabel": "Herramientas",
+      "right": [
+        { "title": "Audaces", "detail": "Moldería digital" },
+        { "title": "Illustrator", "detail": "Fichas técnicas · geometrales" },
+        { "title": "Photoshop", "detail": "Edición · moodboards" },
+        { "title": "CapCut", "detail": "Contenido audiovisual" },
+        { "title": "Canva", "detail": "Identidad visual · redes" },
+        { "title": "Paquete Office", "detail": "Gestión · stock" }
+      ]
+    },
+    {
+      "type": "collections",
+      "visible": true,
+      "nav": "Colecciones",
+      "bg": "alt",
+      "bigTitle": "Colecciones",
+      "items": [
+        { "title": "Colección I", "year": "2025", "description": "Editá el nombre, la descripción y las fotos de esta colección desde el panel.", "cover": "", "images": [] },
+        { "title": "Colección II", "year": "2025", "description": "Editá el nombre, la descripción y las fotos de esta colección desde el panel.", "cover": "", "images": [] },
+        { "title": "Colección III", "year": "2024", "description": "Editá el nombre, la descripción y las fotos de esta colección desde el panel.", "cover": "", "images": [] }
+      ]
+    },
+    {
+      "type": "experience",
+      "visible": true,
+      "nav": "Experiencia",
+      "bg": "light",
+      "label": "Experiencia",
+      "title": "Trayectoria",
+      "items": [
+        { "year": "2026", "title": "Casa Moncloa", "text": "Diseño y desarrollo de colecciones, fichas técnicas, coordinación con proveedores y talleres de confección, investigación de tendencias, estilismo y presentación de producto para canales digitales, control de calidad y ventas." },
+        { "year": "2025 — 2026", "title": "Community manager & Marketing", "text": "Creación y gestión de contenido digital, identidad visual para redes, estrategias de comunicación orgánica, posicionamiento de marca y planificación de calendarios." },
+        { "year": "2024 — 2026", "title": "Pato Pampa · Urca", "text": "Atención al cliente, control de stock, remitos y picking, redes y contenido, armado de vidriera y ventas corporativas." }
+      ]
+    },
+    {
+      "type": "contact",
+      "visible": true,
+      "nav": "Contacto",
+      "bg": "dark",
+      "label": "Contacto",
+      "title": "Hablemos",
+      "subtitle": "de tu próximo proyecto",
+      "items": [
+        { "label": "Email", "text": "martinacardetti@gmail.com", "url": "mailto:martinacardetti@gmail.com" },
+        { "label": "WhatsApp", "text": "+54 351 349 8642", "url": "https://wa.me/543513498642" },
+        { "label": "LinkedIn", "text": "martina-cardetti", "url": "https://www.linkedin.com/in/martina-cardetti-desing" },
+        { "label": "Ubicación", "text": "Córdoba, Argentina", "url": "" }
+      ]
     }
   ]
 }

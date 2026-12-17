@@ -45,23 +45,21 @@
     </details>
   </section>
 
-  <!-- Editor -->
-  <main id="editor" hidden>
-    <section class="box">
-      <h2>Fotos principales</h2>
-      <div id="main-images" class="slots"></div>
-    </section>
-
-    <section class="box">
-      <div class="row"><h2>Colecciones</h2><button id="add-col">+ Nueva colección</button></div>
-      <div id="cols"></div>
-    </section>
-
+  <!-- Editor + vista previa -->
+  <div id="editor" hidden>
+    <main id="form"></main>
+    <aside class="preview">
+      <div class="preview__bar">
+        <span>Vista previa (sin publicar)</span>
+        <span class="sizes"><button data-w="1280" class="on">Compu</button><button data-w="390">Celular</button></span>
+      </div>
+      <div class="stage"><iframe id="frame" title="Vista previa"></iframe></div>
+    </aside>
     <div class="savebar">
       <span id="status" class="msg">Sin cambios.</span>
       <button id="save" class="primary">Guardar y publicar</button>
     </div>
-  </main>
+  </div>
 
   <script src="admin.js"></script>
 </body>

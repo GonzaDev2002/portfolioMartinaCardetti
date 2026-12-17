@@ -24,8 +24,14 @@ Acceso oculto: tocar el **©** del pie de página, o **Ctrl + Shift + E**. (Tamb
 2. En el panel, abrir *Configurar o cambiar la contraseña*: repositorio, token y una contraseña (12+ caracteres).
 3. El token se guarda **cifrado** (PBKDF2 + AES-GCM) en `admin/key.json`. Pasarle sólo la contraseña a la clienta.
 
-**Uso diario:** contraseña → cambiar fotos, crear/editar/ordenar colecciones → **Guardar y publicar**.
-Cada guardado es un commit; GitHub Pages actualiza en 1–2 minutos.
+**Uso diario:** contraseña → editar → **Guardar y publicar**. Cada guardado es un commit; GitHub Pages actualiza en 1–2 minutos.
+
+Desde el panel se edita **todo** (`data/content.json`), con vista previa en vivo (compu / celular):
+- **Datos generales:** nombre, título de la pestaña, descripción para Google, frase del pie.
+- **Colores y tipografías:** 7 colores y 4 fuentes de Google Fonts.
+- **Secciones:** mostrar/ocultar, subir/bajar, eliminar, agregar nuevas, nombre en el menú y fondo
+  (claro / alterno / acento / oscuro). Tipos: Portada, Franja animada, Texto con foto, Dos listas,
+  Colecciones (con galería), Experiencia, Contacto. En los títulos, `*palabra*` = cursiva.
 
 Cambiar contraseña o token vencido: repetir la configuración. Como `key.json` es público, usar una contraseña larga.
 
@@ -35,5 +41,3 @@ Cambiar contraseña o token vencido: repetir la configuración. Como `key.json` 
 ```
 python -m http.server 8000
 ```
-
-Textos (sobre mí, formación, experiencia, contacto) se editan directo en `index.html`.
