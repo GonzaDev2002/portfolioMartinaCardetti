@@ -11,13 +11,13 @@
       "alt": "#e9e8e0",
       "accent": "#c0cace",
       "soft": "#d1ccc4",
-      "dark": "#1d1b19",
+      "dark": "#a2b3b1",
       "text": "#1d1b19",
       "muted": "#6d6862"
     },
     "fonts": {
       "display": "Italiana",
-      "script": "Allura",
+      "script": "Monsieur La Doulaise",
       "body": "Cormorant Garamond",
       "label": "Jost"
     }
@@ -40,11 +40,21 @@
       "nav": "",
       "bg": "alt",
       "items": [
-        { "text": "Moldería" },
-        { "text": "Estilismo" },
-        { "text": "Confección" },
-        { "text": "Desarrollo de producto" },
-        { "text": "Análisis textil" }
+        {
+          "text": "Moldería"
+        },
+        {
+          "text": "Estilismo"
+        },
+        {
+          "text": "Confección"
+        },
+        {
+          "text": "Desarrollo de producto"
+        },
+        {
+          "text": "Análisis textil"
+        }
       ]
     },
     {
@@ -65,31 +75,68 @@
       "bg": "light",
       "leftLabel": "Formación",
       "left": [
-        { "title": "Tecnicatura en Diseño de Indumentaria", "detail": "Universidad de Morón · ISDA · 2023 — 2025" },
-        { "title": "Workshop intensivo de Estilismo de Moda", "detail": "Nataliee Schiaverano · 2024" },
-        { "title": "Seminario en Asesoría de Imagen", "detail": "Instituto Superior de Diseño y Arte · 2023" },
-        { "title": "Bachiller en Ciencias Sociales y Humanidades", "detail": "Colegio Fasta Santo Domingo de Guzmán · 2017 — 2022" }
+        {
+          "title": "Tecnicatura en Diseño de Indumentaria",
+          "detail": "Universidad de Morón · ISDA · 2023 — 2025"
+        },
+        {
+          "title": "Workshop intensivo de Estilismo de Moda",
+          "detail": "Nataliee Schiaverano · 2024"
+        },
+        {
+          "title": "Seminario en Asesoría de Imagen",
+          "detail": "Instituto Superior de Diseño y Arte · 2023"
+        },
+        {
+          "title": "Bachiller en Ciencias Sociales y Humanidades",
+          "detail": "Colegio Fasta Santo Domingo de Guzmán · 2017 — 2022"
+        }
       ],
       "rightLabel": "Herramientas",
       "right": [
-        { "title": "Audaces", "detail": "Moldería digital" },
-        { "title": "Illustrator", "detail": "Fichas técnicas · geometrales" },
-        { "title": "Photoshop", "detail": "Edición · moodboards" },
-        { "title": "CapCut", "detail": "Contenido audiovisual" },
-        { "title": "Canva", "detail": "Identidad visual · redes" },
-        { "title": "Paquete Office", "detail": "Gestión · stock" }
+        {
+          "title": "Audaces",
+          "detail": "Moldería digital"
+        },
+        {
+          "title": "Illustrator",
+          "detail": "Fichas técnicas · geometrales"
+        },
+        {
+          "title": "Photoshop",
+          "detail": "Edición · moodboards"
+        },
+        {
+          "title": "CapCut",
+          "detail": "Contenido audiovisual"
+        },
+        {
+          "title": "Canva",
+          "detail": "Identidad visual · redes"
+        },
+        {
+          "title": "Paquete Office",
+          "detail": "Gestión · stock"
+        }
       ]
     },
     {
       "type": "collections",
       "visible": true,
-      "nav": "Colecciones",
+      "nav": "Colección - FM",
       "bg": "alt",
-      "bigTitle": "Colecciones",
+      "bigTitle": "fashion design ★ ★ ★ ",
       "items": [
-        { "title": "Colección I", "year": "2025", "description": "Editá el nombre, la descripción y las fotos de esta colección desde el panel.", "cover": "", "images": [] },
-        { "title": "Colección II", "year": "2025", "description": "Editá el nombre, la descripción y las fotos de esta colección desde el panel.", "cover": "", "images": [] },
-        { "title": "Colección III", "year": "2024", "description": "Editá el nombre, la descripción y las fotos de esta colección desde el panel.", "cover": "", "images": [] }
+        {
+          "title": "Colección Flor Metálica",
+          "year": "2025",
+          "description": "Esta colección toma como punto de partida la flor metálica del Museo Guggenheim de Bilbao, una obra arquitectónica diseñada por Frank Gehry. Esta flor, que corona el atrio central del edificio, representa la unión perfecta entre arte, tecnología y naturaleza, al conjugar la precisión de la ingeniería con la fluidez de las formas orgánicas.\nEncuentro en esta figura una armonía entre rigidez y fluidez, estructura y movimiento, lo contemporáneo y lo clásico. La flor metálica, construida con placas de titanio curvadas, genera reflejos cambiantes que transforman la luz en textura y movimiento, evocando pétalos vivos a partir de un material frío y técnico.\nEl plateado, protagonista de la paleta, se impone como símbolo de modernidad y serenidad, acompañando la búsqueda estética de una marca que transforma la solidez en arte y la estructura en expresión.\nEsta colección busca el equilibrio entre lo calculado y lo natural, como una flor metálica que florece desde la precisión hacia la libertad.",
+          "cover": "",
+          "images": [
+            "img/uploads/1797548453486-0-coleccion-flor-met-lica.jpg",
+            "img/uploads/1797548466362-0-cinco-siluetas-traseras-en-blanco-y-plat.jpg"
+          ]
+        }
       ]
     },
     {
@@ -100,9 +147,21 @@
       "label": "Experiencia",
       "title": "Trayectoria",
       "items": [
-        { "year": "2026", "title": "Casa Moncloa", "text": "Diseño y desarrollo de colecciones, fichas técnicas, coordinación con proveedores y talleres de confección, investigación de tendencias, estilismo y presentación de producto para canales digitales, control de calidad y ventas." },
-        { "year": "2025 — 2026", "title": "Community manager & Marketing", "text": "Creación y gestión de contenido digital, identidad visual para redes, estrategias de comunicación orgánica, posicionamiento de marca y planificación de calendarios." },
-        { "year": "2024 — 2026", "title": "Pato Pampa · Urca", "text": "Atención al cliente, control de stock, remitos y picking, redes y contenido, armado de vidriera y ventas corporativas." }
+        {
+          "year": "2026",
+          "title": "Casa Moncloa",
+          "text": "Diseño y desarrollo de colecciones, fichas técnicas, coordinación con proveedores y talleres de confección, investigación de tendencias, estilismo y presentación de producto para canales digitales, control de calidad y ventas."
+        },
+        {
+          "year": "2025 — 2026",
+          "title": "Community manager & Marketing",
+          "text": "Creación y gestión de contenido digital, identidad visual para redes, estrategias de comunicación orgánica, posicionamiento de marca y planificación de calendarios."
+        },
+        {
+          "year": "2024 — 2026",
+          "title": "Pato Pampa · Urca",
+          "text": "Atención al cliente, control de stock, remitos y picking, redes y contenido, armado de vidriera y ventas corporativas."
+        }
       ]
     },
     {
@@ -114,10 +173,26 @@
       "title": "Hablemos",
       "subtitle": "de tu próximo proyecto",
       "items": [
-        { "label": "Email", "text": "martinacardetti@gmail.com", "url": "mailto:martinacardetti@gmail.com" },
-        { "label": "WhatsApp", "text": "+54 351 349 8642", "url": "https://wa.me/543513498642" },
-        { "label": "LinkedIn", "text": "martina-cardetti", "url": "https://www.linkedin.com/in/martina-cardetti-desing" },
-        { "label": "Ubicación", "text": "Córdoba, Argentina", "url": "" }
+        {
+          "label": "Email",
+          "text": "martinacardetti@gmail.com",
+          "url": "mailto:martinacardetti@gmail.com"
+        },
+        {
+          "label": "WhatsApp",
+          "text": "+54 351 349 8642",
+          "url": "https://wa.me/543513498642"
+        },
+        {
+          "label": "LinkedIn",
+          "text": "martina-cardetti",
+          "url": "https://www.linkedin.com/in/martina-cardetti-desing"
+        },
+        {
+          "label": "Ubicación",
+          "text": "Córdoba, Argentina",
+          "url": ""
+        }
       ]
     }
   ]
